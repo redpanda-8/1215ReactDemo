@@ -1,0 +1,14 @@
+li{
+    span{
+        background-color: #d64519;
+        color: #fff;
+        padding: 5px;
+        text-align:  center;
+        margin-left:  10px;
+    }
+}
+.task-title.done {
+    text-decoration: line-through;
+    opacity: 0.7;
+    font-style: italic;
+}
